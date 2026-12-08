@@ -1,6 +1,46 @@
 @use 'variables';
 @use 'sass:color';
 
+*:focus-visible {
+  outline: 3px solid #ffd166 !important;
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 1000;
+  background: #000;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  border-radius: 0.25rem;
+
+  &:focus {
+    top: 1rem;
+  }
+}
+
+.card .img-container:focus-visible,
+.card-down .img-container:focus-visible {
+  display: block;
+}
+
+address.contact {
+  font-style: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
 //GENERAL
 //START OF HEADER
 %topBar {

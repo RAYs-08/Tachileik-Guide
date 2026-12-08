@@ -95,6 +95,16 @@ body {
         }
       }
     }
+
+    .contact {
+      display: flex;
+      justify-self: center;
+      padding-block-start: 20px;
+
+      .contact-text {
+        font-weight: 500;
+      }
+    }
       
     .cards-container1,
     .cards-container2 {

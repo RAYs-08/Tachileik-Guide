@@ -35,27 +35,28 @@
 
 <body>
 <!--START OF BODY-->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div id="header"></div>
 
-  <main>
+  <main id="main-content">
   <!--START OF MAIN-->
-    <h2 class="welcome">Welcome to the Tachileik Guide!</h2>
+    <h1 class="welcome">Welcome to the Tachileik Guide!</h1>
     <p class="follow-up">Explore the beauty of Tachileik with our comprehensive guide.</p>
 
-    <div class="weather-info">
+    <section class="weather-info" aria-label="Current local information">
       <div class="first-weather-row">
-        <img class="weather-icon" src="images/weather-icon (1).svg" alt="Weather-Icon">
+        <img class="weather-icon" src="images/weather-icon (1).svg" alt="" aria-hidden="true">
         
         <div class="weather-container">
           <p class="weather-text">Weather</p>
-          <p id="weather">Loading...</p>
+          <p id="weather" aria-live="polite">Loading...</p>
         </div>
 
-        <p id="temperature">Loading...</p>
+        <p id="temperature" aria-live="polite">Loading...</p>
       </div>
       
       <div class="second-weather-row">
-        <img class="clock-icon" src="images/clock-icon (1).svg" alt="Clock-Icon">
+        <img class="clock-icon" src="images/clock-icon (1).svg" alt="" aria-hidden="true">
 
         <div class="clock-text-container">
           <p class="clock-text1">Local Time</p>
@@ -63,83 +64,89 @@
         </div>
 
         <div>
-          <p id="local-time">--:--</p>
-          <div id="local-date"></div>
+          <p id="local-time" aria-live="polite">--:--</p>
+          <time id="local-date"></time>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="cards-container1">
-      <div class="card">
-        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/places-to-hang-out.html">
-          <img class="img" src="images/img2.png" alt="Places to Hang Out" loading="eager" decoding="async" fetchpriority="high">
+    <address class="contact">
+      <p class="email">
+        <span class="contact-text">Contact Email:</span> examplePlaceholder@gmail.com
+      </p>
+    </address>
+
+    <section class="cards-container1" aria-label="Explore Tachileik">
+      <article class="card">
+        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/places-to-hang-out.html" aria-label="Explore places to hang out">
+          <img class="img" src="images/img2.png" alt="Cafes and local hangout spots in Tachileik" loading="eager" decoding="async" fetchpriority="high">
         </a>
-        <div class="card-title">Places to Hang Out</div>
-        <div class="description">
+        <h2 class="card-title">Places to Hang Out</h2>
+        <p class="description">
           Find your favorite places to relax, grab a bite, and enjoy good times with friends. Explore Tachileik's cafés, restaurants, and local hangout spots.
-        </div>
-      </div>
+        </p>
+      </article>
 
-      <div class="card-down">
-        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/pagodas.html">
-          <img class="img" src="images/temple.png" alt="Pagodas And Monasteries" loading="eager" decoding="async" fetchpriority="high">
+      <article class="card-down">
+        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/pagodas.html" aria-label="Explore pagodas and monasteries">
+          <img class="img" src="images/temple.png" alt="Golden pagoda and monastery in Tachileik" loading="eager" decoding="async" fetchpriority="high">
         </a>
-        <div class="card-title">Pagodas / Monasteries</div>
-        <div class="description">
+        <h2 class="card-title">Pagodas / Monasteries</h2>
+        <p class="description">
           Explore Tachileik's beautiful pagodas and monasteries, where golden stupas, stunning architecture, and rich cultural heritage create unforgettable sights.
-        </div>
-      </div>
+        </p>
+      </article>
 
-      <div class="card">
-        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/local-markets.html">
-          <img class="img" src="images/SnFEyh2oDvaNOJQfcMAujyVOB-jiiSwL-f52LvR13aoZJwIIqnyJbkn3SBU4xixi9l1EBzee65t_29WYkrBfz5Sn_pTcyrygx_bmz1-sH93n67tfgxj6CEBc_IGyyyPQIz2jNd_o9pTVyCtwMfGjGwdp.png" alt="Local Markets" loading="eager" decoding="async" fetchpriority="high">
+      <article class="card">
+        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/local-markets.html" aria-label="Explore local markets">
+          <img class="img" src="images/SnFEyh2oDvaNOJQfcMAujyVOB-jiiSwL-f52LvR13aoZJwIIqnyJbkn3SBU4xixi9l1EBzee65t_29WYkrBfz5Sn_pTcyrygx_bmz1-sH93n67tfgxj6CEBc_IGyyyPQIz2jNd_o9pTVyCtwMfGjGwdp.png" alt="Busy local market in Tachileik" loading="eager" decoding="async" fetchpriority="high">
         </a>
-        <div class="card-title">Local Markets</div>
-        <div class="description">
+        <h2 class="card-title">Local Markets</h2>
+        <p class="description">
           Discover the vibrant local markets of Tachileik, filled with fresh produce, everyday essentials, local delicacies, and lively street vendors.
-        </div>
-      </div>
+        </p>
+      </article>
 
-      <div class="card-down">
-        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/Restaurents.html">
-          <img class="img" src="images/dafs.png" alt="Restaurents" loading="lazy" decoding="async">
+      <article class="card-down">
+        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/Restaurents.html" aria-label="Explore restaurants">
+          <img class="img" src="images/dafs.png" alt="Restaurant dining area in Tachileik" loading="lazy" decoding="async">
         </a>
-        <div class="card-title">Restaurents</div>
-        <div class="description">
+        <h2 class="card-title">Restaurants</h2>
+        <p class="description">
           Discover Tachileik's dining scene, from cozy cafés to local restaurants serving delicious food and refreshing drinks.
-        </div>
-      </div>
+        </p>
+      </article>
 
-      <div class="card">
-        <a class="img-container" href=https://rays-08.github.io/Tachileik-Guide/attractions-sightseeing.html>
-          <img class="img" src="images/fs.png" alt="Attractions & Sightseeing" loading="lazy" decoding="async">
+      <article class="card">
+        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/attractions-sightseeing.html" aria-label="Explore attractions and sightseeing">
+          <img class="img" src="images/fs.png" alt="Scenic attraction in Tachileik" loading="lazy" decoding="async">
         </a>
-        <div class="card-title">Attractions & Sightseeing</div>
-        <div class="description">
+        <h2 class="card-title">Attractions &amp; Sightseeing</h2>
+        <p class="description">
           Explore the attractions and interesting places in Tachileik, from scenic spots and cultural landmarks to fun destinations worth visiting.
-        </div>
-      </div>
+        </p>
+      </article>
 
-      <div class="card-down">
-        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/nearby-attractions.html">
-          <img class="img" src="images/cvc.png" alt="Nearby Attractions" loading="lazy" decoding="async">
+      <article class="card-down">
+        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/nearby-attractions.html" aria-label="Explore attractions near Tachileik">
+          <img class="img" src="images/cvc.png" alt="Mountain and natural scenery near Tachileik" loading="lazy" decoding="async">
         </a>
-        <div class="card-title">Nearby Attractions</div>
-        <div class="description">
+        <h2 class="card-title">Nearby Attractions</h2>
+        <p class="description">
           Discover interesting destinations near Tachileik, from scenic mountain villages and natural attractions to relaxing spots and exciting places across the border.
-        </div>
-      </div>
+        </p>
+      </article>
 
-      <div class="card">
-        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/accommodation.html">
-          <img class="img" src="images/jky.png" alt="Accommodation" loading="lazy" decoding="async">
+      <article class="card">
+        <a class="img-container" href="https://rays-08.github.io/Tachileik-Guide/accommodation.html" aria-label="Explore accommodation">
+          <img class="img" src="images/jky.png" alt="Hotel or guesthouse accommodation in Tachileik" loading="lazy" decoding="async">
         </a>
-        <div class="card-title">Accommodation</div>
-        <div class="description">
+        <h2 class="card-title">Accommodation</h2>
+        <p class="description">
           Find comfortable places to stay in Tachileik, from budget-friendly guesthouses to hotels and relaxing resorts.
-        </div>
-      </div>
-    </div>
+        </p>
+      </article>
+    </section>
   <!--END OF MAIN-->
   </main>
 

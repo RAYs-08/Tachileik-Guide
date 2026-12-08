@@ -124,8 +124,13 @@ body {
         @extend %card2;
         overflow: hidden;
 
+        &:focus-visible {
+          .img-container2 .img2 {
+            @extend %card2-img-hover;
+          }
+        }
+
         .img-container2 {
-          cursor: pointer;
           width: 50cqw;
           min-width: 150px;
           overflow: hidden;
@@ -191,7 +196,7 @@ body {
       }
     }
 
-    .cards-container2 > div:nth-child(4):has(p.card-title2) {
+    .cards-container2 > .card2.card-title-compact {
       .card-info-container {
         .card-title2 {
           font-size: clamp(0.8rem, 1.6cqw, 1.5rem);

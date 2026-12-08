@@ -7,9 +7,9 @@
 
       <div class="right-section">
         <div class="weather-clock">
-          <img class="weather-icon" src="images/weather-icon (1).svg" alt="Weather-Icon">
+          <img class="weather-icon" src="images/weather-icon (1).svg" alt="" aria-hidden="true">
           
-          <div class="weather-container">
+          <div class="weather-container" role="status" aria-live="polite">
             <p id="temperature">Loading...</p>
             <p id="weather">Loading...</p>
           </div>
@@ -18,11 +18,11 @@
         <div class="separator"></div>
 
         <div class="weather-clock">
-          <img class="clock-icon" src="images/clock-icon (1).svg" alt="Clock-Icon">
+          <img class="clock-icon" src="images/clock-icon (1).svg" alt="" aria-hidden="true">
 
           <div class="clock-container">
-            <p id="local-time">--:--</p>
-            <div id="local-date"></div>
+            <p id="local-time" aria-live="polite">--:--</p>
+            <time id="local-date"></time>
           </div>
         </div>
 

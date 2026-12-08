@@ -61,7 +61,9 @@ function updateTime() {
 
   if (!element) return;
 
-  element.textContent = time.format(new Date()).toUpperCase();
+  const now = new Date();
+  element.textContent = time.format(now).toUpperCase();
+  element.dateTime = now.toISOString();
 }
 
 setInterval(updateTime, 60000);
@@ -73,14 +75,17 @@ function updateLocalDate() {
   const element = document.getElementById("local-date");
 
   if (!element) return;
-
-  element.textContent = new Intl.DateTimeFormat("en-GB", {
+  const now = new Date();
+  const formattedDate = new Intl.DateTimeFormat("en-GB", {
     timeZone: "Asia/Yangon",
     weekday: "short",
     day: "2-digit",
     month: "short",
     year: "numeric"
-  }).format(new Date());
+  }).format(now);
+
+  element.textContent = formattedDate;
+  element.dateTime = now.toISOString();
 }
 
 setInterval(updateLocalDate, 60000);
