@@ -188,3 +188,29 @@ address.contact {
     padding: 1rem;
   }
 //END OF card2
+
+//START OF INPUT
+%input {
+  padding: 8px;
+  background: color.adjust(variables.$secondary-surface, $lightness: 25%);
+  color: color.adjust(variables.$primary-txt-color, $lightness: -3%);
+  border: 1px solid variables.$secondary-color;
+  outline: 1px solid variables.$primary-surface;
+  outline-offset: 1px;
+  border-radius: 2px;
+  
+  &::placeholder {
+    color: color.adjust(variables.$primary-txt-color, $lightness: -3%); 
+  }
+
+  // Browser autofill
+  &:-webkit-autofill,
+  &:-webkit-autofill:hover,
+  &:-webkit-autofill:focus,
+  &:-webkit-autofill:active {
+    -webkit-text-fill-color: color.adjust(variables.$primary-txt-color, $lightness: -3%);
+    -webkit-box-shadow: 0 0 0 1000px color.adjust(variables.$secondary-surface, $lightness: 25%) inset;
+    caret-color: variables.$primary-txt-color;
+  }
+}
+//END OF INPUT

@@ -3,7 +3,7 @@
 @use 'utilities';
 @use 'sass:color';
 
-//START OF PLACES TO HANG OUT
+//START OF CONTENT PAGES
 body {
   header {
     .right-section {
@@ -205,4 +205,149 @@ body {
     }
   }
 }
-//END OF PLACES TO HANG OUT
+//END OF CONTENT PAGES
+
+//START OF CONTACT FORM
+.contact-body {
+  padding: 0;
+  margin: 0;
+  background: color.adjust(variables.$bg-color, $lightness: -6%);
+  
+
+  .contact-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    
+
+    .content-container {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: fit-content;
+      white-space: wrap;
+      padding-inline: 2rem;
+      background-color: variables.$primary-surface;
+      padding: 20px 40px;
+      border-radius: 10px;
+      border: 1px solid variables.$border-color;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+
+      .contact-intro {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+
+      .contact-heading {
+        font-size: variables.$contact-titles;
+      }
+
+      .contact-container {
+        display: flex;
+        flex-direction: column;
+        border-block: 1px solid variables.$border-color;
+        padding-block: 20px;
+        padding-inline: 10px;
+
+        #contact-form {
+          margin-block-start: 1rem;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          background-color: variables.$secondary-surface;
+          padding: 1rem;
+          border-radius: 5px;
+          box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+          width: 100;
+
+          .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-block-end: 2rem;
+
+            label {
+              font-weight: 500;
+
+              span {
+                color: variables.$secondary-color;
+              }
+            }
+
+            input {
+              @extend %input;
+            }
+
+            textarea {
+              @extend %input;
+              
+              vertical-align: top;
+              height: clamp(100px, 15vw, 170px);
+            }
+
+            [aria-invalid='true'] {
+              border: 2px solid #ff7777;
+            }
+
+            .field-error {
+              min-height: 1.1rem;
+              color: #ff7777;
+              font-size: 0.85rem;
+            }
+          }
+
+          #submit-btn {
+            font-size: variables.$description-size;
+            font-weight: 600;
+            display: flex;
+            flex-direction: column;
+            align-self: center;
+            color: color.adjust(variables.$secondary-color, $lightness: 15%);
+            border: 1px solid variables.$secondary-color;
+            border-radius: 1rem;
+            width: 80%;
+            padding-block: 8px;
+            background: color.adjust(variables.$primary-surface, $lightness: 2%);
+            transition: background-color 0.15s ease-in-out,
+            transform 0.15s ease;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            outline: 1px solid variables.$border-color;
+
+            &:hover {
+              cursor: pointer;
+              background: color.adjust(variables.$primary-surface, $lightness: -2%);
+            }
+
+            &:active {
+              transform: scale(0.98);
+            }
+          }
+
+          #form-status {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            text-align: center;
+          }
+
+          .form-status-error {
+            color: #ff7777;
+          }
+
+          .form-status-success {
+            color: #a7d7a7;
+          }
+        }
+      }
+
+      .home {
+        font-size: variables.$description-size;
+        text-align: center;
+      }
+    }
+  }
+}
+//END OF CONTACT FORM

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" href="images/Golden Pagoda Travel Badge.png" type="image/png">
+
+  <title>Contact Us | Tachileik Guide</title>
+
+  <meta
+    name="description"
+    content="Contact Tachileik Guide with your questions, suggestions, and feedback about exploring Tachileik."
+  >
+
+  <link rel="stylesheet" href="css/tachileik-guide.min.css">
+  <link rel="preload" href="css/tachileik-guide.min.css" as="style" fetchpriority="high">
+</head>
+
+<body class="contact-body">
+  <main id="main-content" class="contact-page"> 
+    <div class="content-container">
+      <!-- Introduction -->
+      <section
+        class="contact-intro"
+        aria-labelledby="contact-heading-id"
+      >
+        <h1 id="contact-heading-id" class="contact-heading">Contact Us</h1>
+
+        <p>
+          Have a question, suggestion, or feedback?
+          We'd love to hear from you!
+        </p>
+      </section>
+
+      <!-- Contact Form -->
+      <section
+        class="contact-container"
+        aria-labelledby="form-heading"
+      >
+
+        <h2 class="contact-heading">Send Us a Message</h2>
+
+        <p id="form-description">
+          Fill out the form below and we'll get back to you
+          as soon as possible.
+        </p>
+
+        <form
+          id="contact-form"
+          novalidate
+          aria-describedby="form-description">
+
+          <!-- Name -->
+          <div class="form-group">
+            <label for="name">
+              Your Name <span aria-hidden="true">*</span>
+            </label>
+
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              autocomplete="name"
+              minlength="2"
+              maxlength="100"
+              aria-describedby="name-error"
+              required
+            >
+            <span class="field-error" id="name-error" aria-live="polite"></span>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email">
+              Your Email <span aria-hidden="true">*</span>
+            </label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              autocomplete="email"
+              maxlength="254"
+              aria-describedby="email-error"
+              required
+            >
+            <span class="field-error" id="email-error" aria-live="polite"></span>
+          </div>
+
+          <!-- Subject -->
+          <div class="form-group">
+            <label for="title">
+              Subject <span aria-hidden="true">*</span>
+            </label>
+
+            <input
+              type="text"
+              id="title"
+              name="title"
+              placeholder="What is this about?"
+              minlength="2"
+              maxlength="150"
+              aria-describedby="title-error"
+              required
+            >
+            <span class="field-error" id="title-error" aria-live="polite"></span>
+          </div>
+
+          <!-- Message -->
+          <div class="form-group">
+            <label for="message">
+              Message <span aria-hidden="true">*</span>
+            </label>
+
+            <textarea
+              id="message"
+              name="message"
+              rows="7"
+              minlength="10"
+              maxlength="5000"
+              placeholder="Write your message here..."
+              aria-describedby="message-error"
+              required
+            ></textarea>
+            <span class="field-error" id="message-error" aria-live="polite"></span>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" id="submit-btn">
+            Send Message
+          </button>
+
+          <!-- Form Feedback -->
+          <p
+            id="form-status"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          ></p>
+
+        </form>
+
+      </section>
+
+      <a class="home" href="https://rays-08.github.io/Tachileik-Guide/index.html">Home &lt;</a>
+    </div>
+
+  </main>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- JavaScript -->
+  <script src="./javascript/tachileik-guide.js" defer></script> 
+
+</body>
+</html>

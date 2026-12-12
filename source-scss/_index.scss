@@ -98,11 +98,23 @@ body {
 
     .contact {
       display: flex;
+      flex-direction: column;
       justify-self: center;
+      align-items: center;
+      gap: 10px;
       padding-block-start: 20px;
 
       .contact-text {
         font-weight: 500;
+
+        .email {
+          font-weight: normal;
+        }
+      }
+
+      .contact-link {
+        text-decoration: underline;
+        color: variables.$secondary-color;
       }
     }
       
