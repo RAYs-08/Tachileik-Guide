@@ -119,6 +119,7 @@ body {
       gap: 1.5rem;
       row-gap: 3rem;
       margin-block: 5rem;
+      align-items: stretch;
 
       .card2 {
         @extend %card2;
@@ -160,6 +161,7 @@ body {
           flex-direction: column;
           border-left: 1rem solid variables.$border-color2;
           padding: 0.5rem 1rem;
+          padding-block-end: 1.5rem;
 
           .card-title2 {
             margin-block-start: 0.5rem;

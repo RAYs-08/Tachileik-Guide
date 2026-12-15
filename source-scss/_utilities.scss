@@ -177,7 +177,6 @@ address.contact {
   %card2 {
     display: flex;
     width: clamp(400px, 50cqw, 600px);
-    height: clamp(300px, 30cqw, 400px);
     border-radius: 0.5rem;
     box-shadow: variables.$card-shadow;
     border: 1px solid variables.$border-color;
